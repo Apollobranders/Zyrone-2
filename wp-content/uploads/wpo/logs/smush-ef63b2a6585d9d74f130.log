@@ -1,0 +1,468 @@
+[2025-11-27 10:47:26 : INFO] - Re_Smush_It_Task server status: Online 
+[2025-11-27 10:47:28 : INFO] - A total of 65 tasks of type smush found and will be processed in this iteration 
+[2025-11-27 10:47:28 : DEBUG] - Lock option (updraft_lock_smush, wplw_options) was created in the database 
+[2025-11-27 10:47:28 : INFO] - Lock (updraft_lock_smush, wplw_options) acquired after initialising the database 
+[2025-11-27 10:47:28 : INFO] - Processing task with ID : 1, and type 'smush' 
+[2025-11-27 10:47:28 : INFO] - Re_Smush_It_Task - Attachment ID : 30, Started on : November 27, 2025 10:47:26 
+[2025-11-27 10:47:28 : INFO] - File: Hero-BG-scaled.png, Compression quality: 92 
+[2025-11-27 10:47:34 : INFO] - Backing up the original image - 2025/11/Hero-BG-scaled-updraft-pre-smush-original.png 
+[2025-11-27 10:47:44 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:47:44 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Hero-BG-scaled.png.The file was compressed from 2.07 MB to 1.93 MB, saving 6.73 percent, using WP-Optimize 
+[2025-11-27 10:47:44 : INFO] - Completed processing task with ID : 1, and type 'smush' 
+[2025-11-27 10:47:44 : INFO] - Processing task with ID : 2, and type 'smush' 
+[2025-11-27 10:47:44 : INFO] - Re_Smush_It_Task - Attachment ID : 48, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:47:44 : INFO] - File: Featured-icon.png, Compression quality: 92 
+[2025-11-27 10:47:45 : INFO] - Backing up the original image - 2025/11/Featured-icon-updraft-pre-smush-original.png 
+[2025-11-27 10:47:45 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:47:45 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Featured-icon.png.The file was compressed from 4.33 KB to 2.48 KB, saving 42.71 percent, using WP-Optimize 
+[2025-11-27 10:47:45 : INFO] - Completed processing task with ID : 2, and type 'smush' 
+[2025-11-27 10:47:45 : INFO] - Processing task with ID : 3, and type 'smush' 
+[2025-11-27 10:47:45 : INFO] - Re_Smush_It_Task - Attachment ID : 52, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:47:45 : INFO] - File: Frame-1261157533.png, Compression quality: 92 
+[2025-11-27 10:47:46 : INFO] - Backing up the original image - 2025/11/Frame-1261157533-updraft-pre-smush-original.png 
+[2025-11-27 10:47:48 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:47:48 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-1261157533.png.The file was compressed from 817 bytes to 692 bytes, saving 15.3 percent, using WP-Optimize 
+[2025-11-27 10:47:48 : INFO] - Completed processing task with ID : 3, and type 'smush' 
+[2025-11-27 10:47:48 : INFO] - Processing task with ID : 4, and type 'smush' 
+[2025-11-27 10:47:48 : INFO] - Re_Smush_It_Task - Attachment ID : 89, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:47:48 : INFO] - File: Frame-1261157639.png, Compression quality: 92 
+[2025-11-27 10:47:49 : INFO] - Backing up the original image - 2025/11/Frame-1261157639-updraft-pre-smush-original.png 
+[2025-11-27 10:47:50 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:47:50 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-1261157639.png.The file was compressed from 5.93 KB to 3.16 KB, saving 46.63 percent, using WP-Optimize 
+[2025-11-27 10:47:50 : INFO] - Completed processing task with ID : 4, and type 'smush' 
+[2025-11-27 10:47:50 : INFO] - Processing task with ID : 5, and type 'smush' 
+[2025-11-27 10:47:50 : INFO] - Re_Smush_It_Task - Attachment ID : 197, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:47:50 : INFO] - File: Frame-1261157509.png, Compression quality: 92 
+[2025-11-27 10:47:51 : INFO] - Backing up the original image - 2025/11/Frame-1261157509-updraft-pre-smush-original.png 
+[2025-11-27 10:47:51 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:47:51 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-1261157509.png.The file was compressed from 319 bytes to 290 bytes, saving 9.09 percent, using WP-Optimize 
+[2025-11-27 10:47:51 : INFO] - Completed processing task with ID : 5, and type 'smush' 
+[2025-11-27 10:47:51 : INFO] - Processing task with ID : 6, and type 'smush' 
+[2025-11-27 10:47:51 : INFO] - Re_Smush_It_Task - Attachment ID : 226, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:47:51 : INFO] - File: arrow_downward.png, Compression quality: 92 
+[2025-11-27 10:47:52 : INFO] - Backing up the original image - 2025/11/arrow_downward-updraft-pre-smush-original.png 
+[2025-11-27 10:47:52 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:47:52 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/arrow_downward.png.The file was compressed from 240 bytes to 240 bytes, saving 0 percent, using WP-Optimize 
+[2025-11-27 10:47:52 : INFO] - Completed processing task with ID : 6, and type 'smush' 
+[2025-11-27 10:47:52 : INFO] - Processing task with ID : 7, and type 'smush' 
+[2025-11-27 10:47:52 : INFO] - Re_Smush_It_Task - Attachment ID : 299, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:47:52 : INFO] - File: adani.png, Compression quality: 92 
+[2025-11-27 10:47:53 : INFO] - Backing up the original image - 2025/11/adani-updraft-pre-smush-original.png 
+[2025-11-27 10:47:53 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:47:53 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/adani.png.The file was compressed from 3.19 KB to 1.51 KB, saving 52.77 percent, using WP-Optimize 
+[2025-11-27 10:47:53 : INFO] - Completed processing task with ID : 7, and type 'smush' 
+[2025-11-27 10:47:53 : INFO] - Processing task with ID : 8, and type 'smush' 
+[2025-11-27 10:47:53 : INFO] - Re_Smush_It_Task - Attachment ID : 300, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:47:53 : INFO] - File: Perplexity.png, Compression quality: 92 
+[2025-11-27 10:47:54 : INFO] - Backing up the original image - 2025/11/Perplexity-updraft-pre-smush-original.png 
+[2025-11-27 10:47:55 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:47:55 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Perplexity.png.The file was compressed from 5.62 KB to 2.50 KB, saving 55.58 percent, using WP-Optimize 
+[2025-11-27 10:47:55 : INFO] - Completed processing task with ID : 8, and type 'smush' 
+[2025-11-27 10:47:55 : INFO] - Processing task with ID : 9, and type 'smush' 
+[2025-11-27 10:47:55 : INFO] - Re_Smush_It_Task - Attachment ID : 301, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:47:55 : INFO] - File: Pfizer.png, Compression quality: 92 
+[2025-11-27 10:47:56 : INFO] - Backing up the original image - 2025/11/Pfizer-updraft-pre-smush-original.png 
+[2025-11-27 10:47:57 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:47:57 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Pfizer.png.The file was compressed from 2.70 KB to 1.28 KB, saving 52.48 percent, using WP-Optimize 
+[2025-11-27 10:47:57 : INFO] - Completed processing task with ID : 9, and type 'smush' 
+[2025-11-27 10:47:57 : INFO] - Processing task with ID : 10, and type 'smush' 
+[2025-11-27 10:47:57 : INFO] - Re_Smush_It_Task - Attachment ID : 302, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:47:57 : INFO] - File: Google.png, Compression quality: 92 
+[2025-11-27 10:47:58 : INFO] - Backing up the original image - 2025/11/Google-updraft-pre-smush-original.png 
+[2025-11-27 10:47:58 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:47:58 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Google.png.The file was compressed from 4.62 KB to 1.93 KB, saving 58.14 percent, using WP-Optimize 
+[2025-11-27 10:47:58 : INFO] - Completed processing task with ID : 10, and type 'smush' 
+[2025-11-27 10:47:58 : INFO] - Processing task with ID : 11, and type 'smush' 
+[2025-11-27 10:47:58 : INFO] - Re_Smush_It_Task - Attachment ID : 303, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:47:58 : INFO] - File: Tesla.png, Compression quality: 92 
+[2025-11-27 10:47:59 : INFO] - Backing up the original image - 2025/11/Tesla-updraft-pre-smush-original.png 
+[2025-11-27 10:48:00 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:00 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Tesla.png.The file was compressed from 3.14 KB to 1.45 KB, saving 53.83 percent, using WP-Optimize 
+[2025-11-27 10:48:00 : INFO] - Completed processing task with ID : 11, and type 'smush' 
+[2025-11-27 10:48:00 : INFO] - Processing task with ID : 12, and type 'smush' 
+[2025-11-27 10:48:00 : INFO] - Re_Smush_It_Task - Attachment ID : 304, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:00 : INFO] - File: SpaceX.png, Compression quality: 92 
+[2025-11-27 10:48:01 : INFO] - Backing up the original image - 2025/11/SpaceX-updraft-pre-smush-original.png 
+[2025-11-27 10:48:02 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:02 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/SpaceX.png.The file was compressed from 4.51 KB to 2.00 KB, saving 55.74 percent, using WP-Optimize 
+[2025-11-27 10:48:02 : INFO] - Completed processing task with ID : 12, and type 'smush' 
+[2025-11-27 10:48:02 : INFO] - Processing task with ID : 13, and type 'smush' 
+[2025-11-27 10:48:02 : INFO] - Re_Smush_It_Task - Attachment ID : 305, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:02 : INFO] - File: Microsoft.png, Compression quality: 92 
+[2025-11-27 10:48:03 : INFO] - Backing up the original image - 2025/11/Microsoft-updraft-pre-smush-original.png 
+[2025-11-27 10:48:06 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:06 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Microsoft.png.The file was compressed from 5.44 KB to 2.34 KB, saving 56.99 percent, using WP-Optimize 
+[2025-11-27 10:48:06 : INFO] - Completed processing task with ID : 13, and type 'smush' 
+[2025-11-27 10:48:06 : INFO] - Processing task with ID : 14, and type 'smush' 
+[2025-11-27 10:48:06 : INFO] - Re_Smush_It_Task - Attachment ID : 306, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:06 : INFO] - File: Cursor.png, Compression quality: 92 
+[2025-11-27 10:48:06 : INFO] - Backing up the original image - 2025/11/Cursor-updraft-pre-smush-original.png 
+[2025-11-27 10:48:07 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:07 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Cursor.png.The file was compressed from 3.25 KB to 1.51 KB, saving 53.57 percent, using WP-Optimize 
+[2025-11-27 10:48:07 : INFO] - Completed processing task with ID : 14, and type 'smush' 
+[2025-11-27 10:48:07 : INFO] - Processing task with ID : 15, and type 'smush' 
+[2025-11-27 10:48:07 : INFO] - Re_Smush_It_Task - Attachment ID : 307, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:07 : INFO] - File: Lovable.png, Compression quality: 92 
+[2025-11-27 10:48:08 : INFO] - Backing up the original image - 2025/11/Lovable-updraft-pre-smush-original.png 
+[2025-11-27 10:48:09 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:09 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Lovable.png.The file was compressed from 6.44 KB to 2.57 KB, saving 60.19 percent, using WP-Optimize 
+[2025-11-27 10:48:09 : INFO] - Completed processing task with ID : 15, and type 'smush' 
+[2025-11-27 10:48:09 : INFO] - Processing task with ID : 16, and type 'smush' 
+[2025-11-27 10:48:09 : INFO] - Re_Smush_It_Task - Attachment ID : 353, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:09 : INFO] - File: Why-Zyrone_.png, Compression quality: 92 
+[2025-11-27 10:48:10 : INFO] - Backing up the original image - 2025/11/Why-Zyrone_-updraft-pre-smush-original.png 
+[2025-11-27 10:48:14 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:14 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Why-Zyrone_.png.The file was compressed from 30.60 KB to 13.08 KB, saving 57.26 percent, using WP-Optimize 
+[2025-11-27 10:48:14 : INFO] - Completed processing task with ID : 16, and type 'smush' 
+[2025-11-27 10:48:14 : INFO] - Processing task with ID : 17, and type 'smush' 
+[2025-11-27 10:48:14 : INFO] - Re_Smush_It_Task - Attachment ID : 354, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:14 : INFO] - File: Frame-1261157614.png, Compression quality: 92 
+[2025-11-27 10:48:15 : INFO] - Backing up the original image - 2025/11/Frame-1261157614-updraft-pre-smush-original.png 
+[2025-11-27 10:48:19 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:19 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-1261157614.png.The file was compressed from 38.95 KB to 15.75 KB, saving 59.57 percent, using WP-Optimize 
+[2025-11-27 10:48:19 : INFO] - Completed processing task with ID : 17, and type 'smush' 
+[2025-11-27 10:48:19 : INFO] - Processing task with ID : 18, and type 'smush' 
+[2025-11-27 10:48:19 : INFO] - Re_Smush_It_Task - Attachment ID : 381, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:19 : INFO] - File: Frame-1261157594.png, Compression quality: 92 
+[2025-11-27 10:48:20 : INFO] - Backing up the original image - 2025/11/Frame-1261157594-updraft-pre-smush-original.png 
+[2025-11-27 10:48:24 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:24 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-1261157594.png.The file was compressed from 253.01 KB to 129.47 KB, saving 48.83 percent, using WP-Optimize 
+[2025-11-27 10:48:24 : INFO] - Completed processing task with ID : 18, and type 'smush' 
+[2025-11-27 10:48:24 : INFO] - Processing task with ID : 19, and type 'smush' 
+[2025-11-27 10:48:24 : INFO] - Re_Smush_It_Task - Attachment ID : 392, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:24 : INFO] - File: ChatGPT-Image-Nov-5-2025-08_45_58-PM-1-scaled.png, Compression quality: 92 
+[2025-11-27 10:48:27 : INFO] - Backing up the original image - 2025/11/ChatGPT-Image-Nov-5-2025-08_45_58-PM-1-scaled-updraft-pre-smush-original.png 
+[2025-11-27 10:48:28 : INFO] - A total of 47 tasks of type smush found and will be processed in this iteration 
+[2025-11-27 10:48:28 : DEBUG] - Lock option (updraft_lock_smush, wplw_options) already existed in the database 
+[2025-11-27 10:48:28 : INFO] - Lock (updraft_lock_smush, wplw_options) could not be acquired (it is locked) 
+[2025-11-27 10:48:28 : INFO] - Failed to gain semaphore lock (smush) - another process is already processing the queue - aborting (if this is wrong - i.e. if the other process crashed without removing the lock, then another can be started after 1 minute 
+[2025-11-27 10:48:28 : INFO] - Cleaning up tasks of type (smush). A total of 18 tasks will be deleted. 
+[2025-11-27 10:48:35 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:35 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/ChatGPT-Image-Nov-5-2025-08_45_58-PM-1-scaled.png.The file was compressed from 1.73 MB to 1.50 MB, saving 13.23 percent, using WP-Optimize 
+[2025-11-27 10:48:35 : INFO] - Completed processing task with ID : 19, and type 'smush' 
+[2025-11-27 10:48:35 : INFO] - Processing task with ID : 20, and type 'smush' 
+[2025-11-27 10:48:35 : INFO] - Re_Smush_It_Task - Attachment ID : 416, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:35 : INFO] - File: Frame-1261157650-e1764143874693.png, Compression quality: 92 
+[2025-11-27 10:48:36 : INFO] - Backing up the original image - 2025/11/Frame-1261157650-e1764143874693-updraft-pre-smush-original.png 
+[2025-11-27 10:48:39 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:39 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-1261157650-e1764143874693.png.The file was compressed from 59.55 KB to 17.86 KB, saving 70.02 percent, using WP-Optimize 
+[2025-11-27 10:48:39 : INFO] - Completed processing task with ID : 20, and type 'smush' 
+[2025-11-27 10:48:39 : INFO] - Processing task with ID : 21, and type 'smush' 
+[2025-11-27 10:48:39 : INFO] - Re_Smush_It_Task - Attachment ID : 418, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:39 : INFO] - File: Frame-1261157651.png, Compression quality: 92 
+[2025-11-27 10:48:40 : INFO] - Backing up the original image - 2025/11/Frame-1261157651-updraft-pre-smush-original.png 
+[2025-11-27 10:48:42 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:42 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-1261157651.png.The file was compressed from 132.33 KB to 56.34 KB, saving 57.43 percent, using WP-Optimize 
+[2025-11-27 10:48:42 : INFO] - Completed processing task with ID : 21, and type 'smush' 
+[2025-11-27 10:48:42 : INFO] - Processing task with ID : 22, and type 'smush' 
+[2025-11-27 10:48:42 : INFO] - Re_Smush_It_Task - Attachment ID : 419, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:42 : INFO] - File: Frame-1261157652.png, Compression quality: 92 
+[2025-11-27 10:48:43 : INFO] - Backing up the original image - 2025/11/Frame-1261157652-updraft-pre-smush-original.png 
+[2025-11-27 10:48:45 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:45 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-1261157652.png.The file was compressed from 69.29 KB to 21.53 KB, saving 68.92 percent, using WP-Optimize 
+[2025-11-27 10:48:45 : INFO] - Completed processing task with ID : 22, and type 'smush' 
+[2025-11-27 10:48:45 : INFO] - Processing task with ID : 23, and type 'smush' 
+[2025-11-27 10:48:45 : INFO] - Re_Smush_It_Task - Attachment ID : 420, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:45 : INFO] - File: Frame-1261157653.png, Compression quality: 92 
+[2025-11-27 10:48:47 : INFO] - Backing up the original image - 2025/11/Frame-1261157653-updraft-pre-smush-original.png 
+[2025-11-27 10:48:49 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:49 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-1261157653.png.The file was compressed from 69.29 KB to 21.53 KB, saving 68.92 percent, using WP-Optimize 
+[2025-11-27 10:48:49 : INFO] - Completed processing task with ID : 23, and type 'smush' 
+[2025-11-27 10:48:49 : INFO] - Processing task with ID : 24, and type 'smush' 
+[2025-11-27 10:48:49 : INFO] - Re_Smush_It_Task - Attachment ID : 421, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:49 : INFO] - File: Frame-1261157654.png, Compression quality: 92 
+[2025-11-27 10:48:51 : INFO] - Backing up the original image - 2025/11/Frame-1261157654-updraft-pre-smush-original.png 
+[2025-11-27 10:48:53 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:48:53 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-1261157654.png.The file was compressed from 69.29 KB to 21.53 KB, saving 68.92 percent, using WP-Optimize 
+[2025-11-27 10:48:53 : INFO] - Completed processing task with ID : 24, and type 'smush' 
+[2025-11-27 10:48:53 : INFO] - Processing task with ID : 25, and type 'smush' 
+[2025-11-27 10:48:53 : INFO] - Re_Smush_It_Task - Attachment ID : 484, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:48:53 : INFO] - File: Frame-1000002864.png, Compression quality: 92 
+[2025-11-27 10:48:55 : INFO] - Backing up the original image - 2025/11/Frame-1000002864-updraft-pre-smush-original.png 
+[2025-11-27 10:49:00 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:49:00 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-1000002864.png.The file was compressed from 70.14 KB to 28.51 KB, saving 59.35 percent, using WP-Optimize 
+[2025-11-27 10:49:00 : INFO] - Completed processing task with ID : 25, and type 'smush' 
+[2025-11-27 10:49:00 : INFO] - Processing task with ID : 26, and type 'smush' 
+[2025-11-27 10:49:00 : INFO] - Re_Smush_It_Task - Attachment ID : 485, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:49:00 : INFO] - File: pie-02.png, Compression quality: 92 
+[2025-11-27 10:49:01 : INFO] - Backing up the original image - 2025/11/pie-02-updraft-pre-smush-original.png 
+[2025-11-27 10:49:02 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:49:02 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/pie-02.png.The file was compressed from 16.79 KB to 7.42 KB, saving 55.81 percent, using WP-Optimize 
+[2025-11-27 10:49:02 : INFO] - Completed processing task with ID : 26, and type 'smush' 
+[2025-11-27 10:49:02 : INFO] - Processing task with ID : 27, and type 'smush' 
+[2025-11-27 10:49:02 : INFO] - Re_Smush_It_Task - Attachment ID : 563, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:49:02 : INFO] - File: ChatGPT-Image-Nov-5-2025-06_33_20-PM-1-scaled.png, Compression quality: 92 
+[2025-11-27 10:49:05 : INFO] - Backing up the original image - 2025/11/ChatGPT-Image-Nov-5-2025-06_33_20-PM-1-scaled-updraft-pre-smush-original.png 
+[2025-11-27 10:49:15 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:49:15 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/ChatGPT-Image-Nov-5-2025-06_33_20-PM-1-scaled.png.The file was compressed from 2.58 MB to 2.54 MB, saving 1.55 percent, using WP-Optimize 
+[2025-11-27 10:49:15 : INFO] - Completed processing task with ID : 27, and type 'smush' 
+[2025-11-27 10:49:15 : INFO] - Processing task with ID : 28, and type 'smush' 
+[2025-11-27 10:49:15 : INFO] - Re_Smush_It_Task - Attachment ID : 613, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:49:15 : INFO] - File: Secure-Integrations.png, Compression quality: 92 
+[2025-11-27 10:49:16 : INFO] - Backing up the original image - 2025/11/Secure-Integrations-updraft-pre-smush-original.png 
+[2025-11-27 10:49:20 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:49:20 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Secure-Integrations.png.The file was compressed from 27.94 KB to 11.68 KB, saving 58.2 percent, using WP-Optimize 
+[2025-11-27 10:49:20 : INFO] - Completed processing task with ID : 28, and type 'smush' 
+[2025-11-27 10:49:20 : INFO] - Processing task with ID : 29, and type 'smush' 
+[2025-11-27 10:49:20 : INFO] - Re_Smush_It_Task - Attachment ID : 614, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:49:20 : INFO] - File: Group-43963.png, Compression quality: 92 
+[2025-11-27 10:49:23 : INFO] - Backing up the original image - 2025/11/Group-43963-updraft-pre-smush-original.png 
+[2025-11-27 10:49:32 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:49:32 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Group-43963.png.The file was compressed from 1,008.94 KB to 402.95 KB, saving 60.06 percent, using WP-Optimize 
+[2025-11-27 10:49:32 : INFO] - Completed processing task with ID : 29, and type 'smush' 
+[2025-11-27 10:49:32 : INFO] - Processing task with ID : 30, and type 'smush' 
+[2025-11-27 10:49:32 : INFO] - Re_Smush_It_Task - Attachment ID : 627, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:49:32 : INFO] - File: image-2.png, Compression quality: 92 
+[2025-11-27 10:49:35 : INFO] - Backing up the original image - 2025/11/image-2-updraft-pre-smush-original.png 
+[2025-11-27 10:49:42 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:49:42 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/image-2.png.The file was compressed from 2.33 MB to 794.24 KB, saving 66.7 percent, using WP-Optimize 
+[2025-11-27 10:49:42 : INFO] - Completed processing task with ID : 30, and type 'smush' 
+[2025-11-27 10:49:42 : INFO] - Processing task with ID : 31, and type 'smush' 
+[2025-11-27 10:49:42 : INFO] - Re_Smush_It_Task - Attachment ID : 628, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:49:42 : INFO] - File: image-2-1.png, Compression quality: 92 
+[2025-11-27 10:49:45 : INFO] - Backing up the original image - 2025/11/image-2-1-updraft-pre-smush-original.png 
+[2025-11-27 10:49:54 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:49:54 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/image-2-1.png.The file was compressed from 2.72 MB to 995.44 KB, saving 64.26 percent, using WP-Optimize 
+[2025-11-27 10:49:54 : INFO] - Completed processing task with ID : 31, and type 'smush' 
+[2025-11-27 10:49:54 : INFO] - Processing task with ID : 32, and type 'smush' 
+[2025-11-27 10:49:54 : INFO] - Re_Smush_It_Task - Attachment ID : 629, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:49:54 : INFO] - File: image-2-2.png, Compression quality: 92 
+[2025-11-27 10:49:57 : INFO] - Backing up the original image - 2025/11/image-2-2-updraft-pre-smush-original.png 
+[2025-11-27 10:50:05 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:50:05 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/image-2-2.png.The file was compressed from 2.29 MB to 748.62 KB, saving 68.1 percent, using WP-Optimize 
+[2025-11-27 10:50:05 : INFO] - Completed processing task with ID : 32, and type 'smush' 
+[2025-11-27 10:50:05 : INFO] - Processing task with ID : 33, and type 'smush' 
+[2025-11-27 10:50:05 : INFO] - Re_Smush_It_Task - Attachment ID : 630, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:50:05 : INFO] - File: image-2-3.png, Compression quality: 92 
+[2025-11-27 10:50:18 : INFO] - Backing up the original image - 2025/11/image-2-3-updraft-pre-smush-original.png 
+[2025-11-27 10:50:27 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:50:27 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/image-2-3.png.The file was compressed from 2.60 MB to 906.96 KB, saving 65.94 percent, using WP-Optimize 
+[2025-11-27 10:50:27 : INFO] - Completed processing task with ID : 33, and type 'smush' 
+[2025-11-27 10:50:27 : INFO] - Processing task with ID : 34, and type 'smush' 
+[2025-11-27 10:50:27 : INFO] - Re_Smush_It_Task - Attachment ID : 631, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:50:27 : INFO] - File: image-2-4.png, Compression quality: 92 
+[2025-11-27 10:50:30 : INFO] - Backing up the original image - 2025/11/image-2-4-updraft-pre-smush-original.png 
+[2025-11-27 10:50:38 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:50:38 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/image-2-4.png.The file was compressed from 2.40 MB to 895.61 KB, saving 63.53 percent, using WP-Optimize 
+[2025-11-27 10:50:38 : INFO] - Completed processing task with ID : 34, and type 'smush' 
+[2025-11-27 10:50:38 : INFO] - Processing task with ID : 35, and type 'smush' 
+[2025-11-27 10:50:38 : INFO] - Re_Smush_It_Task - Attachment ID : 632, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:50:38 : INFO] - File: ChatGPT-Image-Nov-12-2025-03_29_24-PM-1.png, Compression quality: 92 
+[2025-11-27 10:50:40 : INFO] - Backing up the original image - 2025/11/ChatGPT-Image-Nov-12-2025-03_29_24-PM-1-updraft-pre-smush-original.png 
+[2025-11-27 10:50:42 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:50:42 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/ChatGPT-Image-Nov-12-2025-03_29_24-PM-1.png.The file was compressed from 294.75 KB to 157.12 KB, saving 46.7 percent, using WP-Optimize 
+[2025-11-27 10:50:42 : INFO] - Completed processing task with ID : 35, and type 'smush' 
+[2025-11-27 10:50:42 : INFO] - Processing task with ID : 36, and type 'smush' 
+[2025-11-27 10:50:42 : INFO] - Re_Smush_It_Task - Attachment ID : 671, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:50:42 : INFO] - File: ChatGPT-Image-Nov-12-2025-03_29_24-PM-1-2-scaled.png, Compression quality: 92 
+[2025-11-27 10:50:45 : INFO] - Backing up the original image - 2025/11/ChatGPT-Image-Nov-12-2025-03_29_24-PM-1-2-scaled-updraft-pre-smush-original.png 
+[2025-11-27 10:50:52 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:50:52 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/ChatGPT-Image-Nov-12-2025-03_29_24-PM-1-2-scaled.png.The file was compressed from 1.51 MB to 1.42 MB, saving 5.65 percent, using WP-Optimize 
+[2025-11-27 10:50:52 : INFO] - Completed processing task with ID : 36, and type 'smush' 
+[2025-11-27 10:50:52 : INFO] - Processing task with ID : 37, and type 'smush' 
+[2025-11-27 10:50:52 : INFO] - Re_Smush_It_Task - Attachment ID : 675, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:50:52 : INFO] - File: Product-scaled.png, Compression quality: 92 
+[2025-11-27 10:50:54 : INFO] - Backing up the original image - 2025/11/Product-scaled-updraft-pre-smush-original.png 
+[2025-11-27 10:51:03 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:51:03 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Product-scaled.png.The file was compressed from 392.23 KB to 368.84 KB, saving 5.96 percent, using WP-Optimize 
+[2025-11-27 10:51:03 : INFO] - Completed processing task with ID : 37, and type 'smush' 
+[2025-11-27 10:51:03 : INFO] - Processing task with ID : 38, and type 'smush' 
+[2025-11-27 10:51:03 : INFO] - Re_Smush_It_Task - Attachment ID : 701, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:51:03 : INFO] - File: image-2-5.png, Compression quality: 92 
+[2025-11-27 10:51:04 : INFO] - Backing up the original image - 2025/11/image-2-5-updraft-pre-smush-original.png 
+[2025-11-27 10:51:06 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:51:06 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/image-2-5.png.The file was compressed from 148.89 KB to 47.19 KB, saving 68.31 percent, using WP-Optimize 
+[2025-11-27 10:51:06 : INFO] - Completed processing task with ID : 38, and type 'smush' 
+[2025-11-27 10:51:06 : INFO] - Processing task with ID : 39, and type 'smush' 
+[2025-11-27 10:51:06 : INFO] - Re_Smush_It_Task - Attachment ID : 702, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:51:06 : INFO] - File: image-2-6.png, Compression quality: 92 
+[2025-11-27 10:51:08 : INFO] - Backing up the original image - 2025/11/image-2-6-updraft-pre-smush-original.png 
+[2025-11-27 10:51:10 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:51:10 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/image-2-6.png.The file was compressed from 150.42 KB to 45.75 KB, saving 69.58 percent, using WP-Optimize 
+[2025-11-27 10:51:10 : INFO] - Completed processing task with ID : 39, and type 'smush' 
+[2025-11-27 10:51:10 : INFO] - Processing task with ID : 40, and type 'smush' 
+[2025-11-27 10:51:10 : INFO] - Re_Smush_It_Task - Attachment ID : 703, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:51:10 : INFO] - File: image-2-7.png, Compression quality: 92 
+[2025-11-27 10:51:11 : INFO] - Backing up the original image - 2025/11/image-2-7-updraft-pre-smush-original.png 
+[2025-11-27 10:51:14 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:51:14 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/image-2-7.png.The file was compressed from 152.57 KB to 47.90 KB, saving 68.6 percent, using WP-Optimize 
+[2025-11-27 10:51:14 : INFO] - Completed processing task with ID : 40, and type 'smush' 
+[2025-11-27 10:51:14 : INFO] - Processing task with ID : 41, and type 'smush' 
+[2025-11-27 10:51:14 : INFO] - Re_Smush_It_Task - Attachment ID : 738, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:51:14 : INFO] - File: ChatGPT-Image-Nov-11-2025-09_08_04-PM-1-scaled.png, Compression quality: 92 
+[2025-11-27 10:51:17 : INFO] - Backing up the original image - 2025/11/ChatGPT-Image-Nov-11-2025-09_08_04-PM-1-scaled-updraft-pre-smush-original.png 
+[2025-11-27 10:51:28 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:51:28 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/ChatGPT-Image-Nov-11-2025-09_08_04-PM-1-scaled.png.The file was compressed from 935.21 KB to 913.28 KB, saving 2.34 percent, using WP-Optimize 
+[2025-11-27 10:51:28 : INFO] - Completed processing task with ID : 41, and type 'smush' 
+[2025-11-27 10:51:28 : INFO] - Processing task with ID : 42, and type 'smush' 
+[2025-11-27 10:51:28 : INFO] - Re_Smush_It_Task - Attachment ID : 754, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:51:28 : INFO] - File: Frame-1261157626.png, Compression quality: 92 
+[2025-11-27 10:51:28 : INFO] - Backing up the original image - 2025/11/Frame-1261157626-updraft-pre-smush-original.png 
+[2025-11-27 10:51:30 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:51:30 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-1261157626.png.The file was compressed from 13.59 KB to 6.92 KB, saving 49.07 percent, using WP-Optimize 
+[2025-11-27 10:51:30 : INFO] - Completed processing task with ID : 42, and type 'smush' 
+[2025-11-27 10:51:30 : INFO] - Processing task with ID : 43, and type 'smush' 
+[2025-11-27 10:51:30 : INFO] - Re_Smush_It_Task - Attachment ID : 881, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:51:30 : INFO] - File: Frame-16@4x-scaled.png, Compression quality: 92 
+[2025-11-27 10:51:33 : INFO] - Backing up the original image - 2025/11/Frame-16@4x-scaled-updraft-pre-smush-original.png 
+[2025-11-27 10:51:41 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:51:41 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-16@4x-scaled.png.The file was compressed from 415.82 KB to 404.24 KB, saving 2.78 percent, using WP-Optimize 
+[2025-11-27 10:51:41 : INFO] - Completed processing task with ID : 43, and type 'smush' 
+[2025-11-27 10:51:41 : INFO] - Processing task with ID : 44, and type 'smush' 
+[2025-11-27 10:51:41 : INFO] - Re_Smush_It_Task - Attachment ID : 885, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:51:41 : INFO] - File: Transparent-scaled-e1764071729675.png, Compression quality: 92 
+[2025-11-27 10:51:43 : INFO] - Backing up the original image - 2025/11/Transparent-scaled-e1764071729675-updraft-pre-smush-original.png 
+[2025-11-27 10:51:51 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:51:51 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Transparent-scaled-e1764071729675.png.The file was compressed from 152.63 KB to 150.46 KB, saving 1.42 percent, using WP-Optimize 
+[2025-11-27 10:51:51 : INFO] - Completed processing task with ID : 44, and type 'smush' 
+[2025-11-27 10:51:51 : INFO] - Processing task with ID : 45, and type 'smush' 
+[2025-11-27 10:51:51 : INFO] - Re_Smush_It_Task - Attachment ID : 893, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:51:51 : INFO] - File: Untitled-design.png, Compression quality: 92 
+[2025-11-27 10:51:52 : INFO] - Backing up the original image - 2025/11/Untitled-design-updraft-pre-smush-original.png 
+[2025-11-27 10:51:53 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:51:53 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Untitled-design.png.The file was compressed from 2.81 KB to 2.38 KB, saving 15.39 percent, using WP-Optimize 
+[2025-11-27 10:51:53 : INFO] - Completed processing task with ID : 45, and type 'smush' 
+[2025-11-27 10:51:53 : INFO] - Processing task with ID : 46, and type 'smush' 
+[2025-11-27 10:51:53 : INFO] - Re_Smush_It_Task - Attachment ID : 909, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:51:53 : INFO] - File: Vector-2.png, Compression quality: 92 
+[2025-11-27 10:51:54 : INFO] - Backing up the original image - 2025/11/Vector-2-updraft-pre-smush-original.png 
+[2025-11-27 10:51:56 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:51:56 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Vector-2.png.The file was compressed from 4.54 KB to 2.52 KB, saving 44.59 percent, using WP-Optimize 
+[2025-11-27 10:51:56 : INFO] - Completed processing task with ID : 46, and type 'smush' 
+[2025-11-27 10:51:56 : INFO] - Processing task with ID : 47, and type 'smush' 
+[2025-11-27 10:51:56 : INFO] - Re_Smush_It_Task - Attachment ID : 934, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:51:56 : INFO] - File: WhatsApp-Image-2025-11-25-at-17.32.47_8714d01b.jpg, Compression quality: 92 
+[2025-11-27 10:51:57 : INFO] - Backing up the original image - 2025/11/WhatsApp-Image-2025-11-25-at-17.32.47_8714d01b-updraft-pre-smush-original.jpg 
+[2025-11-27 10:52:00 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:52:00 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-25-at-17.32.47_8714d01b.jpg.The file was compressed from 32.27 KB to 32.14 KB, saving 0.42 percent, using WP-Optimize 
+[2025-11-27 10:52:00 : INFO] - Completed processing task with ID : 47, and type 'smush' 
+[2025-11-27 10:52:00 : INFO] - Processing task with ID : 48, and type 'smush' 
+[2025-11-27 10:52:00 : INFO] - Re_Smush_It_Task - Attachment ID : 945, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:52:00 : INFO] - File: Colored-scaled-e1764130572107.png, Compression quality: 92 
+[2025-11-27 10:52:01 : INFO] - Backing up the original image - 2025/11/Colored-scaled-e1764130572107-updraft-pre-smush-original.png 
+[2025-11-27 10:52:06 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:52:06 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Colored-scaled-e1764130572107.png.The file was compressed from 12.75 KB to 11.76 KB, saving 7.77 percent, using WP-Optimize 
+[2025-11-27 10:52:06 : INFO] - Completed processing task with ID : 48, and type 'smush' 
+[2025-11-27 10:52:06 : INFO] - Processing task with ID : 49, and type 'smush' 
+[2025-11-27 10:52:06 : INFO] - Re_Smush_It_Task - Attachment ID : 955, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:52:06 : INFO] - File: Colored-removebg-preview.png, Compression quality: 92 
+[2025-11-27 10:52:07 : INFO] - Backing up the original image - 2025/11/Colored-removebg-preview-updraft-pre-smush-original.png 
+[2025-11-27 10:52:08 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:52:08 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Colored-removebg-preview.png.The file was compressed from 25.28 KB to 7.99 KB, saving 68.41 percent, using WP-Optimize 
+[2025-11-27 10:52:08 : INFO] - Completed processing task with ID : 49, and type 'smush' 
+[2025-11-27 10:52:08 : INFO] - Processing task with ID : 50, and type 'smush' 
+[2025-11-27 10:52:08 : INFO] - Re_Smush_It_Task - Attachment ID : 1014, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:52:08 : INFO] - File: WhatsApp_Image_2025-11-25_at_17.32.47_8714d01b-removebg-preview.png, Compression quality: 92 
+[2025-11-27 10:52:10 : INFO] - Backing up the original image - 2025/11/WhatsApp_Image_2025-11-25_at_17.32.47_8714d01b-removebg-preview-updraft-pre-smush-original.png 
+[2025-11-27 10:52:13 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:52:13 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/WhatsApp_Image_2025-11-25_at_17.32.47_8714d01b-removebg-preview.png.The file was compressed from 139.43 KB to 48.53 KB, saving 65.2 percent, using WP-Optimize 
+[2025-11-27 10:52:13 : INFO] - Completed processing task with ID : 50, and type 'smush' 
+[2025-11-27 10:52:13 : INFO] - Processing task with ID : 51, and type 'smush' 
+[2025-11-27 10:52:13 : INFO] - Re_Smush_It_Task - Attachment ID : 1088, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:52:13 : INFO] - File: Colored_-_Copy-removebg-preview-1.png, Compression quality: 92 
+[2025-11-27 10:52:15 : INFO] - Backing up the original image - 2025/11/Colored_-_Copy-removebg-preview-1-updraft-pre-smush-original.png 
+[2025-11-27 10:52:16 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:52:16 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Colored_-_Copy-removebg-preview-1.png.The file was compressed from 47.93 KB to 16.48 KB, saving 65.61 percent, using WP-Optimize 
+[2025-11-27 10:52:16 : INFO] - Completed processing task with ID : 51, and type 'smush' 
+[2025-11-27 10:52:16 : INFO] - Processing task with ID : 52, and type 'smush' 
+[2025-11-27 10:52:16 : INFO] - Re_Smush_It_Task - Attachment ID : 1137, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:52:16 : INFO] - File: Frame-20@4x-scaled.png, Compression quality: 92 
+[2025-11-27 10:52:19 : INFO] - Backing up the original image - 2025/11/Frame-20@4x-scaled-updraft-pre-smush-original.png 
+[2025-11-27 10:52:27 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:52:27 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-20@4x-scaled.png.The file was compressed from 441.84 KB to 428.88 KB, saving 2.93 percent, using WP-Optimize 
+[2025-11-27 10:52:27 : INFO] - Completed processing task with ID : 52, and type 'smush' 
+[2025-11-27 10:52:27 : INFO] - Processing task with ID : 53, and type 'smush' 
+[2025-11-27 10:52:27 : INFO] - Re_Smush_It_Task - Attachment ID : 1142, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:52:27 : INFO] - File: Frame-16@4x-1-scaled.png, Compression quality: 92 
+[2025-11-27 10:52:30 : INFO] - Backing up the original image - 2025/11/Frame-16@4x-1-scaled-updraft-pre-smush-original.png 
+[2025-11-27 10:52:38 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:52:38 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Frame-16@4x-1-scaled.png.The file was compressed from 422.50 KB to 411.07 KB, saving 2.7 percent, using WP-Optimize 
+[2025-11-27 10:52:38 : INFO] - Completed processing task with ID : 53, and type 'smush' 
+[2025-11-27 10:52:38 : INFO] - Processing task with ID : 54, and type 'smush' 
+[2025-11-27 10:52:38 : INFO] - Re_Smush_It_Task - Attachment ID : 1181, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:52:38 : INFO] - File: Group-1261157152-scaled.png, Compression quality: 92 
+[2025-11-27 10:52:42 : INFO] - Backing up the original image - 2025/11/Group-1261157152-scaled-updraft-pre-smush-original.png 
+[2025-11-27 10:52:46 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:52:46 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Group-1261157152-scaled.png.The file was compressed from 1.22 MB to 1.14 MB, saving 6.69 percent, using WP-Optimize 
+[2025-11-27 10:52:46 : INFO] - Completed processing task with ID : 54, and type 'smush' 
+[2025-11-27 10:52:46 : INFO] - Processing task with ID : 55, and type 'smush' 
+[2025-11-27 10:52:46 : INFO] - Re_Smush_It_Task - Attachment ID : 1221, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:52:46 : INFO] - File: Colored-removebg-preview-2.png, Compression quality: 92 
+[2025-11-27 10:52:47 : INFO] - Backing up the original image - 2025/11/Colored-removebg-preview-2-updraft-pre-smush-original.png 
+[2025-11-27 10:52:50 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:52:50 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Colored-removebg-preview-2.png.The file was compressed from 57.82 KB to 20.67 KB, saving 64.24 percent, using WP-Optimize 
+[2025-11-27 10:52:50 : INFO] - Completed processing task with ID : 55, and type 'smush' 
+[2025-11-27 10:52:50 : INFO] - Processing task with ID : 56, and type 'smush' 
+[2025-11-27 10:52:50 : INFO] - Re_Smush_It_Task - Attachment ID : 1228, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:52:50 : INFO] - File: Colored-removebg-preview-3-e1764159358595.png, Compression quality: 92 
+[2025-11-27 10:52:51 : INFO] - Backing up the original image - 2025/11/Colored-removebg-preview-3-e1764159358595-updraft-pre-smush-original.png 
+[2025-11-27 10:52:53 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:52:53 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Colored-removebg-preview-3-e1764159358595.png.The file was compressed from 45.40 KB to 23.31 KB, saving 48.65 percent, using WP-Optimize 
+[2025-11-27 10:52:53 : INFO] - Completed processing task with ID : 56, and type 'smush' 
+[2025-11-27 10:52:53 : INFO] - Processing task with ID : 57, and type 'smush' 
+[2025-11-27 10:52:53 : INFO] - Re_Smush_It_Task - Attachment ID : 1233, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:52:53 : INFO] - File: 3-removebg-preview-2.png, Compression quality: 92 
+[2025-11-27 10:52:54 : INFO] - Backing up the original image - 2025/11/3-removebg-preview-2-updraft-pre-smush-original.png 
+[2025-11-27 10:52:55 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:52:55 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/3-removebg-preview-2.png.The file was compressed from 35.59 KB to 13.43 KB, saving 62.26 percent, using WP-Optimize 
+[2025-11-27 10:52:55 : INFO] - Completed processing task with ID : 57, and type 'smush' 
+[2025-11-27 10:52:55 : INFO] - Processing task with ID : 58, and type 'smush' 
+[2025-11-27 10:52:55 : INFO] - Re_Smush_It_Task - Attachment ID : 1538, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:52:55 : INFO] - File: linkedin.jpg, Compression quality: 92 
+[2025-11-27 10:52:56 : INFO] - Backing up the original image - 2025/11/linkedin-updraft-pre-smush-original.jpg 
+[2025-11-27 10:52:58 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:52:59 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/linkedin.jpg.The file was compressed from 42.68 KB to 40.75 KB, saving 4.51 percent, using WP-Optimize 
+[2025-11-27 10:52:59 : INFO] - Completed processing task with ID : 58, and type 'smush' 
+[2025-11-27 10:52:59 : INFO] - Processing task with ID : 59, and type 'smush' 
+[2025-11-27 10:52:59 : INFO] - Re_Smush_It_Task - Attachment ID : 1549, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:52:59 : INFO] - File: medium_logo_icon_189223.png, Compression quality: 92 
+[2025-11-27 10:52:59 : INFO] - Backing up the original image - 2025/11/medium_logo_icon_189223-updraft-pre-smush-original.png 
+[2025-11-27 10:53:01 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:53:01 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/medium_logo_icon_189223.png.The file was compressed from 7.24 KB to 5.37 KB, saving 25.84 percent, using WP-Optimize 
+[2025-11-27 10:53:01 : INFO] - Completed processing task with ID : 59, and type 'smush' 
+[2025-11-27 10:53:01 : INFO] - Processing task with ID : 60, and type 'smush' 
+[2025-11-27 10:53:01 : INFO] - Re_Smush_It_Task - Attachment ID : 1600, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:53:01 : INFO] - File: WhatsApp-Image-2025-11-27-at-12.21.35_2ba514ea.jpg, Compression quality: 92 
+[2025-11-27 10:53:02 : INFO] - Backing up the original image - 2025/11/WhatsApp-Image-2025-11-27-at-12.21.35_2ba514ea-updraft-pre-smush-original.jpg 
+[2025-11-27 10:53:06 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:53:06 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-27-at-12.21.35_2ba514ea.jpg.The file was compressed from 23.54 KB to 23.54 KB, saving 0 percent, using WP-Optimize 
+[2025-11-27 10:53:06 : INFO] - Completed processing task with ID : 60, and type 'smush' 
+[2025-11-27 10:53:06 : INFO] - Processing task with ID : 61, and type 'smush' 
+[2025-11-27 10:53:06 : INFO] - Re_Smush_It_Task - Attachment ID : 1601, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:53:06 : INFO] - File: Linkedin-bg.png, Compression quality: 92 
+[2025-11-27 10:53:07 : INFO] - Backing up the original image - 2025/11/Linkedin-bg-updraft-pre-smush-original.png 
+[2025-11-27 10:53:11 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:53:11 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Linkedin-bg.png.The file was compressed from 71.08 KB to 37.39 KB, saving 47.4 percent, using WP-Optimize 
+[2025-11-27 10:53:11 : INFO] - Completed processing task with ID : 61, and type 'smush' 
+[2025-11-27 10:53:11 : INFO] - Processing task with ID : 62, and type 'smush' 
+[2025-11-27 10:53:11 : INFO] - Re_Smush_It_Task - Attachment ID : 1605, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:53:11 : INFO] - File: medium.png, Compression quality: 92 
+[2025-11-27 10:53:13 : INFO] - Backing up the original image - 2025/11/medium-updraft-pre-smush-original.png 
+[2025-11-27 10:53:19 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:53:19 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/medium.png.The file was compressed from 254.73 KB to 112.32 KB, saving 55.91 percent, using WP-Optimize 
+[2025-11-27 10:53:19 : INFO] - Completed processing task with ID : 62, and type 'smush' 
+[2025-11-27 10:53:19 : INFO] - Processing task with ID : 63, and type 'smush' 
+[2025-11-27 10:53:19 : INFO] - Re_Smush_It_Task - Attachment ID : 1618, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:53:19 : INFO] - File: Untitled-design-6.png, Compression quality: 92 
+[2025-11-27 10:53:20 : INFO] - Backing up the original image - 2025/11/Untitled-design-6-updraft-pre-smush-original.png 
+[2025-11-27 10:53:22 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:53:22 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Untitled-design-6.png.The file was compressed from 37.59 KB to 22.10 KB, saving 41.21 percent, using WP-Optimize 
+[2025-11-27 10:53:22 : INFO] - Completed processing task with ID : 63, and type 'smush' 
+[2025-11-27 10:53:22 : INFO] - Processing task with ID : 64, and type 'smush' 
+[2025-11-27 10:53:22 : INFO] - Re_Smush_It_Task - Attachment ID : 1631, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:53:22 : INFO] - File: Untitled-design-8.png, Compression quality: 92 
+[2025-11-27 10:53:22 : INFO] - Backing up the original image - 2025/11/Untitled-design-8-updraft-pre-smush-original.png 
+[2025-11-27 10:53:24 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:53:24 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/Untitled-design-8.png.The file was compressed from 16.15 KB to 10.35 KB, saving 35.92 percent, using WP-Optimize 
+[2025-11-27 10:53:24 : INFO] - Completed processing task with ID : 64, and type 'smush' 
+[2025-11-27 10:53:24 : INFO] - Processing task with ID : 65, and type 'smush' 
+[2025-11-27 10:53:24 : INFO] - Re_Smush_It_Task - Attachment ID : 1632, Started on : November 27, 2025 10:47:27 
+[2025-11-27 10:53:24 : INFO] - File: logo-.png, Compression quality: 92 
+[2025-11-27 10:53:25 : INFO] - Backing up the original image - 2025/11/logo--updraft-pre-smush-original.png 
+[2025-11-27 10:53:26 : INFO] - There were no WebP conversion tools found on your server. 
+[2025-11-27 10:53:26 : INFO] - Successfully optimized the image - /home/iezwjgxm/public_html/Zyrone/wp-content/uploads/2025/11/logo-.png.The file was compressed from 5.04 KB to 4.67 KB, saving 7.21 percent, using WP-Optimize 
+[2025-11-27 10:53:26 : INFO] - Completed processing task with ID : 65, and type 'smush' 
+[2025-11-27 10:53:26 : INFO] - Lock option (updraft_lock_smush, wplw_options) released 
+[2025-11-27 10:53:26 : INFO] - Successfully processed the queue (smush). 65 tasks were processed out of 65. 
+[2025-11-27 10:53:26 : INFO] - Lock option (updraft_lock_smush, wplw_options) was deleted from the database 
+[2025-11-27 10:53:26 : INFO] - Cleaning up tasks of type (smush). A total of 47 tasks will be deleted. 

@@ -1,0 +1,51 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* Add your CSS code here.
+
+For example:
+.example {
+    color: red;
+}
+
+For brushing up on your CSS knowledge, check out http://www.w3schools.com/css/css_syntax.asp
+
+End of comment */ 
+
+@media (max-width: 768px){
+	.elementor-element.elementor-element-6685973.e-con-full.tilt.e-flex.wpr-particle-no.wpr-jarallax-no.wpr-parallax-no.wpr-sticky-section-no.e-con.e-child {
+    transform: skewX(0) !important;
+}
+	
+	.position {
+		position:unset !important;
+	}
+	
+	.glass-cards{
+	box-sizing: border-box;
+
+/* Auto layout */
+display: block !important;
+flex-direction: row;
+align-items: center;
+padding: 32px;
+gap: 16px;
+
+width: 394px;
+height: auto !important;
+
+background: linear-gradient(180deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.05) 100%);
+border: 2px solid rgba(255, 255, 255, 0.2);
+backdrop-filter: blur(35.7309px);
+/* Note: backdrop-filter has minimal browser support */
+border-radius: 36px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+}
+	
+}
+
+</style>
+<!-- end Simple Custom CSS and JS -->

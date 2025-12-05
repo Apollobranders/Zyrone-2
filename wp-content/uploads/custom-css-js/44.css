@@ -1,0 +1,181 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* Add your CSS code here.
+
+For example:
+.example {
+    color: red;
+}
+
+For brushing up on your CSS knowledge, check out http://www.w3schools.com/css/css_syntax.asp
+
+End of comment */ 
+
+.secondary-button a.elementor-button.elementor-button-link.elementor-size-sm{
+	box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 12px 20px;
+gap: 10px;
+
+width: 160px;
+height: 41px;
+
+background: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 23.67%, rgba(255, 255, 255, 0.1) 95.5%);
+box-shadow: inset 0px 5px 8px rgba(0, 54, 86, 0.1), inset 0px 4px 6px rgba(255, 255, 255, 0.5);
+backdrop-filter: blur(15px);
+/* Note: backdrop-filter has minimal browser support */
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+}
+
+
+.glass-bg{
+	 background: linear-gradient(
+    135deg,
+    rgba(72, 134, 215, 0.35),
+    rgba(4, 60, 130, 0.85)
+  );
+	
+
+
+  /* Frosted blur */
+/*   backdrop-filter: blur(4px); */
+  -webkit-backdrop-filter: blur(10px);
+/* 	backdrop-filter: blur(1px) */
+
+  /* Glass border */
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  /* Soft glow shadow */
+  box-shadow:
+    0 30px 60px rgba(0, 0, 0, 0.45),
+    inset 0 0 0 1px rgba(255,255,255,0.05);
+
+	
+  color: #ffffff;
+	
+	border-radius:18px;
+	
+/* 	transform: skewX(-7deg); */
+}
+.tilt{
+	transform: skewX(-15deg);
+}
+
+.glass-bg::before{
+content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 28px;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.12),
+    transparent
+  );
+  pointer-events: none;
+}
+
+.glass-cards{
+	box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 32px;
+gap: 16px;
+
+width: 394px;
+height: 144px;
+
+background: linear-gradient(180deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.05) 100%);
+border: 2px solid rgba(255, 255, 255, 0.2);
+backdrop-filter: blur(35.7309px);
+/* Note: backdrop-filter has minimal browser support */
+border-radius: 36px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+}
+
+.bg-red{
+	background: #991B1B;
+    padding: 5px;
+    border-radius: 10px;
+}
+.bg-red img{
+	width:20px;
+}
+
+.flex {
+    display: flex;
+    color: #fff;
+
+    align-items: center;
+}
+
+.flex-2{
+	display:flex;
+}
+.clr-white{
+color:#fff;
+}
+
+.sky-bg{
+	background: #e3e5ed;
+    padding: 5px;
+    border-radius: 10px;
+}
+.flex.\39 165{
+	margin-right:10px;
+}
+
+.blue-clr{
+	color:#3661DC;
+	font-weight:bold;
+}
+
+.footer-cta a.elementor-button.elementor-button-link.elementor-size-sm{
+	box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 12px 20px;
+gap: 10px;
+
+width: 160px;
+height: 41px;
+
+background: rgba(255, 255, 255, 0.2);
+backdrop-filter: blur(10px);
+/* Note: backdrop-filter has minimal browser support */
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+}
+i.fas.fa-arrow-left {
+    background: #fff;
+    border-radius: 50%;
+}
+.elementor-element.elementor-element-230dbe9.e-con-full.e-flex.wpr-particle-no.wpr-jarallax-no.wpr-parallax-no.e-con.e-child {
+    backdrop-filter: blur(10px);
+}</style>
+<!-- end Simple Custom CSS and JS -->

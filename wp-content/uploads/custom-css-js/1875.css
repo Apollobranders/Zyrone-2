@@ -1,0 +1,41 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+div#Header{
+
+      transition:
+        top 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+        left 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+        transform 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+        width 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+        border-radius 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+        padding 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+        background 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+        box-shadow 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+        border-color 0.6s cubic-bezier(0.19, 1, 0.22, 1),
+        color 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+
+
+}
+
+.wpr-sticky-header{
+	  top: 0;
+      left: 0;
+      transform: none;
+      width: 100%;
+      border-radius: 0;
+      padding: 10px 10px 10px 24px; /* from your snippet */
+
+      /* your white glass background */
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      box-shadow:
+        0 10px 35px rgba(15, 23, 42, 0.3),
+        0 0 0 1px rgba(148, 163, 184, 0.25);
+
+      /* text color in expanded state */
+      color: #071F36;
+
+}</style>
+<!-- end Simple Custom CSS and JS -->
